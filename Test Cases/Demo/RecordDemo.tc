@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>ini adalah test case pertama saya</description>
+   <name>RecordDemo</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>66a09d97-11ed-490a-a209-ed8e0bc3486a</testCaseGuid>
+</TestCaseEntity>

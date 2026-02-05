@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>ini adalah pembelajaran awal</description>
+   <name>ManualDemo</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>63a2c9ad-6bd2-49eb-add5-b768d5ea524a</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>ini adalah project pertama saya</description>
+   <name>ScriptDemo_PracticeWeb</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d59375b4-121a-41aa-9117-1c260af46aea</testCaseGuid>
+</TestCaseEntity>

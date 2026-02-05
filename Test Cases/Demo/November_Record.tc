@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test ini diambil pada bulan november</description>
+   <name>November_Record</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>72213887-e4fc-40d4-a26a-51b11bfceb4d</testCaseGuid>
+</TestCaseEntity>
